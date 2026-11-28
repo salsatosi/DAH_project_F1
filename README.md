@@ -1,4 +1,4 @@
-# DAH Project: Measurement of $\Upsilon$-Meson Masses and Differential Production Ratios in $pp$ Collisions with LHCb
+# DAH Project F1: Measurement of $\Upsilon$-Meson Masses and Differential Production Ratios in $pp$ Collisions with LHCb
 
 - Task 1: Read data file and plot six observables
 - Task 2: Evaluate first peak using maximum likelihood fit
