@@ -15,3 +15,5 @@
 Typically, you may run the code in the order of tasks. Always run the top cell with 'pip install iminuit' first. Then, run the cells in Task 1 to open the data file and initialise the dataframe. This project uses 'ups-15.bin' for main analysis and 'mc.bin' for model calibration. 
 
 Specifically for Task 5.1 and 5.2, select the data file 'mc.bin' first and initialise the dataframe via Task 1 cells.
+
+All output images are saved in the ./images folder.
